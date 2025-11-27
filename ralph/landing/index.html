@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ralph</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+<body>
+    <div id="dither-root" data-wave-color="0.5,0.5,0.5" data-disable-animation="false" data-enable-mouse="true" data-mouse-radius="0.3" data-color-num="4" data-wave-amplitude="0.3" data-wave-frequency="3" data-wave-speed="0.05"></div>
+
+    <main>
+        <section class="hero">
+            <h1 class="brand">ralph.</h1>
+        </section>
+        
+        <section class="image-section">
+            <figure class="tilted-card-figure" data-aos="fade-up" data-aos-duration="1000" data-aos-easing="ease-out-cubic">
+                <div class="tilted-card-mobile-alert">Tilt your device or hover to interact</div>
+                <div class="tilted-card-inner">
+                    <img src="ralph.jpg" alt="Ralph" class="tilted-card-img hero-image">
+                    <div class="tilted-card-overlay"></div>
+                    <div class="tilted-card-caption"></div>
+                </div>
+            </figure>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js" defer></script>
+    <script>
+        AOS.init({
+            duration: 500,
+            easing: 'ease-out-cubic',
+            once: false
+        });
+    </script>
+</body>
+</html>
